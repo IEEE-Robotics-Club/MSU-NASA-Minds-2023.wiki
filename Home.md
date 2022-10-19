@@ -6,6 +6,14 @@ This project is broken up into 2 main sub-projects
 
 ## 1. Design of the cooperative mapping protocol for a homogeneous robotic swarm.  
 
+**Mapping Protocol Requirements:**
+
+* Agent state status recognition
+* Swarm state status recognition
+* Redistribution of labor upon agent failure
+* Even Distribution of load over agents
+* Cooperation between agents
+* Data Reporting 
 
 
 ## 2. Design of novel robotic rover to implement the swarming protocol on. 
