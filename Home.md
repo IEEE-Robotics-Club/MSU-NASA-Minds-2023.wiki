@@ -8,6 +8,10 @@ Effectively, this project is broken up into two smaller projects, which each con
 
 ## Pre-Phase A: Concept Studies
 
+Here we gather research on the technology and concepts that have been used in the past. All of our research can be found in the Teams Channel Documents Tab. 
+
+Here are some things that we discovered:
+
 ## Phase A: Concept and Technology Development
 
 ## Phase B: Preliminary Design and Concept
