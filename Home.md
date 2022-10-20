@@ -12,6 +12,8 @@ Here we gather research on the technology and concepts that have been used in th
 
 Here are some things that we discovered:
 
+Swarming robotic systems provide a robust solution to many problems that a mapping robot might encounter. These systems have demonstrated the ability to work cooperatively to traverse difficult terrain and attempt to intervene if a single unit gets stuck. These qualities lead to a robustness in the system, and lowers the stakes for any individual subsystem failure in the field by adding redundancy. Another reason why this decreases the risk, is that a homogenous swarm is considered to be composed of many of the same units. If one unit is deemed irretrievable by the rest of the swarm, it doesn’t necessarily halt the progress of the mission like it would with an irretrievable single, all-purpose rover.
+
 ## Phase A: Concept and Technology Development
 
 ## Phase B: Preliminary Design and Concept
