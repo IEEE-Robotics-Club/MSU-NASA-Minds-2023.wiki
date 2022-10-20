@@ -6,6 +6,9 @@ To be more specific, we are exploring how theses information gathering strategie
 
 Effectively, this project is broken up into two smaller projects, which each contain a system that needs to be designed. This means we will be using a Systems Engineering approach to this project.
 
+Check out the Project Overview page to get an idea of the different phases that the project will be taking, or the Systems Overview page to see the details of the project implementation. 
+
+
 ## Pre-Phase A: Concept Studies
 
 Here we gather research on the technology and concepts that have been used in the past. All of our research can be found in the Teams Channel Documents Tab. 
