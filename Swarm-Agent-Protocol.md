@@ -1,1 +1,1 @@
-Here is where stuff about the Swarm Agent Protocol goes. 
+Here is where the Swarm Agent Protocol design iterations go. 
