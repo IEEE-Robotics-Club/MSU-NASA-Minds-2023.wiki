@@ -6,4 +6,6 @@ To be more specific, we are exploring how theses information gathering strategie
 
 Effectively, this project is broken up into two smaller projects, which each contain a system that needs to be designed. This means we will be using a Systems Engineering approach to this project.
 
+If you are new to this project, please take a look our [Initial Submission](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/wiki/Initial-Submission) page
+
 Check out the [Project Overview](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/wiki/Project-Overview) page to get an idea of the different phases that the project will be taking, or the [Systems Overview](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/wiki/Systems-Overview) page to see the details of the project implementation. 
