@@ -1,1 +1,7 @@
-This is where the design iterations go for the Novel Robotic Swarm design. 
+# Systems Roles 
+
+# Functional Boundaries
+
+# High Level Requirements
+
+# Design Iteration
