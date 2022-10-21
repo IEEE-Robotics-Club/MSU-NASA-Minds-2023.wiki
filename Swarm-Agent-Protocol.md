@@ -5,7 +5,7 @@ In order to measure the effectiveness of the swarm, the protocol will be impleme
 
 # Systems Roles 
 
-The Swarm Agent Protocol is protocol made to be deployed on each agent in a homogenous swarming robotic system, or in swarming robotic simulation software. Humans can deploy this protocol onboard the computing system of each agent once implemented in a programming language. The implementation of the Swarm Agent Protocol interfaces with the Embedded System and controls the behavior of the agent. The collective behavior of the agents through the Swarm Agent Protocol results in the agents gathering data over an area with an even distribution of work.  
+The Swarm Agent Protocol is protocol made to be deployed on each agent in a homogenous swarming robotic system, or in swarming robotic simulation software. Humans can deploy this protocol onboard the computing system of each agent once implemented in a programming language. The implementation of the Swarm Agent Protocol interfaces with the Embedded System and controls the behavior of the agent. The collective behavior of each agent dictated by the Swarm Agent Protocol results in the agents gathering data over an area with an even distribution of work.  
 
 # Functional Boundaries
 
