@@ -21,7 +21,7 @@ The Swarm Agent Protocol does not concern itself with the technique of high reso
 * Dynamically assesses its task based on other Agent states.
 * An Agent can attempt to rescue another agent in the event of individual failure
 
-# Design Iterations
+# Design Iteration 1
 
 ## High Level Swarm Agent Protocol
 The Swarm Agent Protocol is responsible for governing the actions of each agent collectively. 
