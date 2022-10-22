@@ -14,12 +14,17 @@ The Swarm Agent Protocol does not concern itself with the technique of high reso
 
 # High Level Requirements
 
-* A Swarm Agent Protocol is designed to control each agent in a homogenous robotic swarm system. 
+A Swarm Agent Protocol is designed to control each agent in a homogenous robotic swarm system. 
+
 * Has defined Agent states. 
 * Each Agent state has a defined sub-protocol
 * Can communicate with other Agents 
 * Dynamically assesses its task based on other Agent states.
 * An Agent can attempt to rescue another agent in the event of individual failure
+* Redistribution of labor upon agent failure
+* Even Distribution of load over agents
+* Cooperation between agents
+* Data Reporting 
 
 # Design Iteration 1
 
