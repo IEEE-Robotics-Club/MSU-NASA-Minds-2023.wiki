@@ -4,10 +4,16 @@ Swarming robotic systems provide a robust solution to many problems that a mappi
 
 Some robotics research cites that more research and testing needs to be done with application-specific work, so we will be trying to bridge the gap between GPR mapping, and swarming robotic systems. 
 
-
 # Phase A: Concept and Technology Development
 
-This is when we start developing technology design iterations, and concept of operations. 
+We are applying established robotic swarm control methods to the context of autonomous mapping to create a novel protocol that can be applied directly to resource location and mapping. This project is broken up into 2 portions that work together to accomplish our goals. The first portion consists of using researched cooperative swarming techniques to create a protocol for cooperative mapping, and test it through simulations. We will create this protocol by performing trade studies and simulations of different control methods within the constraints of mapping requirements for Ground Penetrating Radar systems. We will then measure the efficiency of each technique with the following metrics through simulation:
+
+* Total energy consumed per agent vs. average agent energy consumed.
+* Time elapsed to map area
+
+These metrics will serve as a fitness score, by which each method can be compared to each other. The highest scoring techniques will be chosen for the novel mapping protocol. Once this mapping protocol is decided upon, it will be implemented on novel hardware.
+
+Here you can find the design iterations for the [Novel Swarm Agent](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/wiki/Novel-Swarm-Agent) and the [Swarm Agent Protocol](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/wiki/Swarm-Agent-Protocol).
 
 # Phase B: Preliminary Design and Concept
 
