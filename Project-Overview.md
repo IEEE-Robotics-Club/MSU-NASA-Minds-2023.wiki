@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/43118015/197360991-c3db10fb-9a86-4af0-a824-6def3576812c.png)
 
-![image](https://user-images.githubusercontent.com/43118015/197361000-655d7b0e-73d8-4d89-9f80-f506bb4df698.png)
+![image](https://user-images.githubusercontent.com/43118015/197361343-ff47af26-4a49-4a42-bf4d-62c8492c134e.png)
 
 
 Swarming robotic systems provide a robust solution to many problems that a mapping robot might encounter. These systems have demonstrated the ability to work cooperatively to traverse difficult terrain and attempt to intervene if a single unit gets stuck. This leads to a robustness in the system, and lowers the stakes for any individual subsystem failure in the field by adding redundancy. Another reason why this decreases the risk, is that a homogenous swarm is considered to be composed of many of the same units. If one unit is deemed irretrievable by the rest of the swarm, it doesn’t necessarily halt the progress of the mission like it would with an irretrievable single, all-purpose rover.
@@ -40,7 +40,7 @@ Here you can find the design iterations for the [Novel Swarm Agent](https://gith
 
 # Phase E: Operations and Sustainment
 
-![image](https://user-images.githubusercontent.com/43118015/197361261-794efe52-47ba-4978-ac67-0e9a1adf9b7f.png)
+![image](https://user-images.githubusercontent.com/43118015/197361392-997e5d03-ba8f-438a-93b8-cabbd897bd7a.png)
 
 
 # Phase F: Closeout
