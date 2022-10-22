@@ -30,3 +30,9 @@ The Swarm Agent Protocol is responsible for governing the actions of each agent 
 ## Swarm State Detection Protocol
 The swarm state detection helps the agents come to a consensus about the state of the swarm.
 [[https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Swarm%20State%20Detection%20Flowchart.jpg]]
+
+## Fault Detection Protocol
+[[https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Fault%20Detection%20Protocol.jpg]]
+
+## Rescue Protocol
+[[https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Rescue%20Protocol.png]]
