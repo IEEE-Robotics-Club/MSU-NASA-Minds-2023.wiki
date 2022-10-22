@@ -13,7 +13,16 @@ The swarm agent is a robotic system that is capable of:
 * Communicating with other agents
 * Avoiding obstacles
 
-## Mechanical System Requirements
+
+# Iteration 1 Design
+
+## Mechanical System
+
+Our first design choice for the mechanical system that holds the electrical and computer system is the Rocker Bogie design. This will allow our robot more flexibility on uneven terrain.
+
+![image](https://user-images.githubusercontent.com/43118015/197350275-32bec8eb-65ca-47fc-b6bb-10640cfc6c91.png)
+
+### Mechanical System Requirements
 * Payload Area
 * Motors x6
 * Wheels x6
@@ -22,14 +31,24 @@ The swarm agent is a robotic system that is capable of:
 * Attach Point
 * Hatch
 
-## Electrical System Requirements 
+## Electrical System
+The electrical system primarily deals with the power delivery to all of the active components on the system as well as the charging and discharging of the onboard batteries. 
+
+![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Electrical%20Block%20Diagram.png)
+
+### Electrical System Requirements 
 
 * Battery Charging/Discharging
 * Motor Power Delivery
 * Peripheral Power Delivery
 * Safety Power Off
 
-## Computer System Requirements 
+## Computer System
+The computer system primarily deals with reading the inputs from the sensors on the system and reacting with its actuators. 
+
+![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/embedded%20systems%20diagram.png)
+
+### Computer System Requirements 
 
 * Bluetooth Transceiver 
 * Microcontroller (Teensy)
@@ -39,22 +58,3 @@ The swarm agent is a robotic system that is capable of:
 * Memory Storage (SD Card)
 * LEDs
 * Motor Interface
-
-# Design Iteration
-
-## Mechanical System
-
-Our first design choice for the mechanical system that holds the electrical and computer system is the Rocker Bogie design. This will allow our robot more flexibility on uneven terrain.
-
-![image](https://user-images.githubusercontent.com/43118015/197350275-32bec8eb-65ca-47fc-b6bb-10640cfc6c91.png)
-
-
-## Electrical System
-The electrical system primarily deals with the power delivery to all of the active components on the system as well as the charging and discharging of the onboard batteries. 
-
-![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Electrical%20Block%20Diagram.png)
-
-## Computer System
-The computer system primarily deals with reading the inputs from the sensors on the system and reacting with its actuators. 
-
-![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/embedded%20systems%20diagram.png)
