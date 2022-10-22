@@ -50,9 +50,11 @@ Our first design choice for the mechanical system that holds the electrical and 
 
 
 ## Electrical System
-The electrical system primarily deals with the power delivery to all of the active components on the system. 
+The electrical system primarily deals with the power delivery to all of the active components on the system as well as the charging and discharging of the onboard batteries. 
+
 ![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Electrical%20Block%20Diagram.png)
 
 ## Computer System
 The computer system primarily deals with reading the inputs from the sensors on the system and reacting with its actuators. 
+
 ![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/embedded%20systems%20diagram.png)
