@@ -12,19 +12,47 @@ The swarm agent is a robotic system that is capable of:
 * Moving around
 * Communicating with other agents
 * Avoiding obstacles
-* Working cooperatively to scan an area
 
 ## Mechanical System Requirements
+* Payload Area
+* Motors x6
+* Wheels x6
+* Body Enclosure
+* Suspension
+* Attach Point
+* Hatch
 
 ## Electrical System Requirements 
-* Battery Charging and Discharging Circuitry
+
+* Battery Charging/Discharging
+* Motor Power Delivery
+* Peripheral Power Delivery
+* Safety Power Off
 
 ## Computer System Requirements 
+
+* Bluetooth Transceiver 
+* Microcontroller (Teensy)
+* Accelerometer/Gyro
+* Light Dependent resistors
+* Lidar/IR detection 
+* Memory Storage (SD Card)
+* LEDs
+* Motor Interface
 
 # Design Iteration
 
 ## Mechanical System
 
+Our first design choice for the mechanical system that holds the electrical and computer system is the Rocker Bogie design. This will allow our robot more flexibility on uneven terrain.
+
+![image](https://user-images.githubusercontent.com/43118015/197350275-32bec8eb-65ca-47fc-b6bb-10640cfc6c91.png)
+
+
 ## Electrical System
+The electrical system primarily deals with the power delivery to all of the active components on the system. 
+![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Electrical%20Block%20Diagram.png)
 
 ## Computer System
+The computer system primarily deals with reading the inputs from the sensors on the system and reacting with its actuators. 
+![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/embedded%20systems%20diagram.png)
