@@ -24,7 +24,9 @@ The Swarm Agent Protocol does not concern itself with the technique of high reso
 # Design Iterations
 
 ## High Level Swarm Agent Protocol
+The Swarm Agent Protocol is responsible for governing the actions of each agent collectively. 
 [[https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Protocol%20Flowchart%20Iteration%201.png]]
 
 ## Swarm State Detection Protocol
+The swarm state detection helps the agents come to a consensus about the state of the swarm.
 [[https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Swarm%20State%20Detection%20Flowchart.jpg]]
