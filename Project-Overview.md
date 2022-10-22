@@ -13,6 +13,8 @@ We are applying established robotic swarm control methods to the context of auto
 
 These metrics will serve as a fitness score, by which each method can be compared to each other. The highest scoring techniques will be chosen for the novel mapping protocol. Once this mapping protocol is decided upon, it will be implemented on novel hardware.
 
+The second portion consists of the physical design of the swarming unit and manufacturing three of them. This portion will happen in tandem with the design of the mapping protocol, so that when the protocol is completed, the team can devote their time to implementing the protocol on the novel hardware. An important aspect to address about this portion is that our physical design is not meant to be an actual prototype of a rover capable of traversing the lunar surface. Rather, it serves as a cost-effective physical prototype to host the cooperative protocols.
+
 Here you can find the design iterations for the [Novel Swarm Agent](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/wiki/Novel-Swarm-Agent) and the [Swarm Agent Protocol](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/wiki/Swarm-Agent-Protocol).
 
 # Phase B: Preliminary Design and Concept
