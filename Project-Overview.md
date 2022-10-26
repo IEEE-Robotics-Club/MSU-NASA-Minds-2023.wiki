@@ -28,6 +28,7 @@ Here you can find the design iterations for the [Novel Swarm Agent](https://gith
 
 ![image](https://user-images.githubusercontent.com/43118015/197920531-a4297d9a-7194-4838-8cfd-35309a4b5939.png)
 
+In Phase-B we will continue to use the Systems Engineering engine to refine the system requirements and create MVP simulations of all of the subsystems. This will include PCB, ARGoS robotic swarm simulator, and Solidworks file creation. 
 
 # Phase C: Final Design and Fabrication
 
