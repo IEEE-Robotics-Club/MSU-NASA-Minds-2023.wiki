@@ -31,10 +31,14 @@ Our first design choice for the mechanical system that holds the electrical and 
 * Attach Point
 * Hatch
 
+![image](https://user-images.githubusercontent.com/43118015/197350275-32bec8eb-65ca-47fc-b6bb-10640cfc6c91.png)
+
 ## Electrical System
 The electrical system primarily deals with the power delivery to all of the active components on the system as well as the charging and discharging of the onboard batteries. 
 
-![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Electrical%20Block%20Diagram.png)
+![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Rocker%20Bogie%20Assembly.pdf)
+
+![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Rocker%20Bogie%20Assembly%20with%20BOM.pdf)
 
 ### Electrical System Requirements 
 
