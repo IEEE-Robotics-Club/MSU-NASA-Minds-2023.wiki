@@ -38,7 +38,7 @@ Our first design choice for the mechanical system that holds the electrical and 
 ## Electrical System
 The electrical system primarily deals with the power delivery to all of the active components on the system as well as the charging and discharging of the onboard batteries. 
 
-![image]()
+![image](https://user-images.githubusercontent.com/43118015/199843103-bf582bf2-5699-48a9-8494-c6856f7e5d3d.png)
 
 ### Electrical System Requirements 
 
@@ -50,6 +50,7 @@ The electrical system primarily deals with the power delivery to all of the acti
 ## Computer System
 The computer system primarily deals with reading the inputs from the sensors on the system and reacting with its actuators. 
 
+![image](https://user-images.githubusercontent.com/43118015/199843133-fc25a9f5-54f8-4043-a2c9-f1a8cecdba29.png)
 
 ### Computer System Requirements 
 
