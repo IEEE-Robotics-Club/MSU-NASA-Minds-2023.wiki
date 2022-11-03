@@ -31,14 +31,14 @@ Our first design choice for the mechanical system that holds the electrical and 
 * Attach Point
 * Hatch
 
-![image](https://user-images.githubusercontent.com/43118015/197350275-32bec8eb-65ca-47fc-b6bb-10640cfc6c91.png)
+![image](https://user-images.githubusercontent.com/43118015/199842894-a830560d-f10d-4bed-85b2-33812edacc5a.png)
+
+![image](https://user-images.githubusercontent.com/43118015/199842946-ea21fb2a-a738-47a3-9729-44850cc278de.png)
 
 ## Electrical System
 The electrical system primarily deals with the power delivery to all of the active components on the system as well as the charging and discharging of the onboard batteries. 
 
-![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Rocker%20Bogie%20Assembly.pdf)
-
-![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/Rocker%20Bogie%20Assembly%20with%20BOM.pdf)
+![image]()
 
 ### Electrical System Requirements 
 
@@ -50,7 +50,6 @@ The electrical system primarily deals with the power delivery to all of the acti
 ## Computer System
 The computer system primarily deals with reading the inputs from the sensors on the system and reacting with its actuators. 
 
-![image](https://github.com/IEEE-Robotics-Club/MSU-NASA-Minds-2023/blob/main/Docs/iteration1/embedded%20systems%20diagram.png)
 
 ### Computer System Requirements 
 
